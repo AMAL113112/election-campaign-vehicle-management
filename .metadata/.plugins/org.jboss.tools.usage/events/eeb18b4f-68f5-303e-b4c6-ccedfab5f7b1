@@ -1,0 +1,11 @@
+#Wed Jul 22 11:00:27 IST 2026
+ct=jbt
+a=finishWizard
+c=0
+s=8
+d=1784698227037
+v=2.2.500
+vl=How many times the 'Finish' button pressed during the day
+cmp=usage
+cl=org.eclipse.ui.internal.wizards.datatransfer.SmartImportWizard
+l=Wizard class name
